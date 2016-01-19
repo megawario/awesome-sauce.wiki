@@ -9,9 +9,5 @@ The mais objective of this piece of software is to develop an easy way for peopl
 
 Nothing more nothing less.
 
-##Technology
-We opted for the use of the following technologies for the server side:
-* node.js
-* mongodb
-
+If you are using this at our current production site, please give us feedback!!
 For more info please check out the other wiki pages!
