@@ -9,6 +9,7 @@ Manipulation of adventure documents
 #### GET
 * :date - supplying a date in the format dd-mm-yyyy where mm in [0,11] returns the adventure document regarding that day.
 Produces: JSON with array containing the adventures for that game day (see datamodel).
+
 #### POST
 * /create - creates new adventure document on the database
 Consumes: JSON with adventure content (see datamodel).
