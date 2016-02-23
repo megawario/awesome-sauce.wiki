@@ -19,6 +19,6 @@ Document model for adventure (pseudo)
         synopsis: {type: String}     //adventure synopsis
     }
 
-#### Custom validations:
+##### Custom validations:
 
 ## User
