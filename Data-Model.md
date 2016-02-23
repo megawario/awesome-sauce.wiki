@@ -1,6 +1,6 @@
 # Data Model
 
-We use mongodb to store information regarding the adventures and the mongoose module for providing a data schema.
+We use MongoDB to store information regarding the adventures and the mongoose module for providing a data schema.
 Each adventure can be considered a single document, and should be stored in its own collection.
 
 ## Adventure
