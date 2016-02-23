@@ -20,3 +20,5 @@ Document model for adventure (pseudo)
     }
 
 ### Custom validations:
+
+## User
