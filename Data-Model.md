@@ -8,7 +8,7 @@ Document model for adventure (pseudo)
     
     {
       date: {type:String, required:true, index:true, unique:false},
-      time_start: Date,                                    //adventure start time
+      time_start: {type:Date, required:true},              //adventure start time
       time_end: Date,                                      //adventure end time
       name: {type: String, required: true, maxlength:20, minlength:1 },        //dm name
       system: {type: String, maxlength:100, minlength:1},                      //game system
